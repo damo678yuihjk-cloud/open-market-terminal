@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+**联系作者：** [Telegram · @damo886688](https://t.me/damo886688)
+
 **加密货币 · 股票 · 外汇 · 贵金属**
 
 一个基于 UniApp + Vue 2 构建的多市场交易前端工程，覆盖桌面 H5、移动 H5、App 与小程序构建，内置行情列表、K 线图表、合约与期权交易入口、钱包、国际化、多主题和响应式布局。
@@ -13,6 +15,13 @@
 ![Theme](https://img.shields.io/badge/Theme-4%20Skins-7C3AED?style=flat-square)
 
 ![Coin UniApp 多市场交易平台](./assets/hero.png)
+
+## 功能演示视频
+
+| PC 专业交易端 | H5 移动交易端 |
+| --- | --- |
+| [![PC 端功能演示](./assets/hero.png)](./assets/videos/market-terminal-pc.mp4) | [![H5 移动端功能演示](./assets/markets-list.png)](./assets/videos/market-terminal-h5.mp4) |
+| [播放 PC 端视频（1 分 11 秒）](./assets/videos/market-terminal-pc.mp4) | [播放 H5 端视频（54 秒）](./assets/videos/market-terminal-h5.mp4) |
 
 ## 项目定位
 
