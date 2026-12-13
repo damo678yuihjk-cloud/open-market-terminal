@@ -4,8 +4,6 @@
 
 [简体中文](README.md) | **English**
 
-**Contact the author:** [Telegram · @damo886688](https://t.me/damo886688)
-
 A multi-market trading front end built with UniApp and Vue 2, covering desktop H5, mobile H5, App and mini program builds. It includes market lists, candlestick charts, contract and options entry points, wallets, internationalization, multiple themes and responsive layouts.
 
 ![UniApp](https://img.shields.io/badge/UniApp-Vue%202-2B9939?style=flat-square)
@@ -20,8 +18,10 @@ A multi-market trading front end built with UniApp and Vue 2, covering desktop H
 
 | PC trading workspace | H5 mobile trading |
 | --- | --- |
-| [![PC feature demo](./assets/hero.png)](./assets/videos/market-terminal-pc.mp4) | [![H5 mobile feature demo](./assets/markets-list.png)](./assets/videos/market-terminal-h5.mp4) |
-| [Play the PC demo (1:11)](./assets/videos/market-terminal-pc.mp4) | [Play the H5 demo (0:54)](./assets/videos/market-terminal-h5.mp4) |
+| [![PC feature demo](./assets/hero.png)](https://t.me/opencss/13) | [![H5 mobile feature demo](./assets/markets-list.png)](https://t.me/opencss/13) |
+| [Watch the PC demo on Telegram (1:11)](https://t.me/opencss/13) | [Watch the H5 demo on Telegram (0:54)](https://t.me/opencss/13) |
+
+Complete PC and H5 walkthroughs: [Telegram demo video](https://t.me/opencss/13)
 
 ## Product Positioning
 

@@ -2,8 +2,6 @@
 
 **简体中文** | [English](README.en.md)
 
-**联系作者：** [Telegram · @damo886688](https://t.me/damo886688)
-
 **加密货币 · 股票 · 外汇 · 贵金属**
 
 一个基于 UniApp + Vue 2 构建的多市场交易前端工程，覆盖桌面 H5、移动 H5、App 与小程序构建，内置行情列表、K 线图表、合约与期权交易入口、钱包、国际化、多主题和响应式布局。
@@ -20,14 +18,16 @@
 
 | PC 专业交易端 | H5 移动交易端 |
 | --- | --- |
-| [![PC 端功能演示](./assets/hero.png)](./assets/videos/market-terminal-pc.mp4) | [![H5 移动端功能演示](./assets/markets-list.png)](./assets/videos/market-terminal-h5.mp4) |
-| [播放 PC 端视频（1 分 11 秒）](./assets/videos/market-terminal-pc.mp4) | [播放 H5 端视频（54 秒）](./assets/videos/market-terminal-h5.mp4) |
+| [![PC 端功能演示](./assets/hero.png)](https://t.me/opencss/13) | [![H5 移动端功能演示](./assets/markets-list.png)](https://t.me/opencss/13) |
+| [在 Telegram 查看 PC 端视频（1 分 11 秒）](https://t.me/opencss/13) | [在 Telegram 查看 H5 端视频（54 秒）](https://t.me/opencss/13) |
+
+完整 PC 与 H5 功能演示：[Telegram 演示视频](https://t.me/opencss/13)
 
 ## 项目定位
 
 Coin UniApp 面向需要同时承载加密资产与股票类市场展示的交易产品，强调统一行情入口、低门槛多端交付和一致性的交易界面体验。
 
-项目当前聚焦前端工程能力与产品界面，不包含撮合、清算、风控或合规资质。实际商用部署时，需要对接自有行情、账户、订单、支付与风控服务，并完成所在地业务合规评估。
+项目当前聚焦前端工程能力与产品界面。实际商用部署时，需要对接自有行情、账户、订单、支付与风控服务，并完成所在地业务合规评估。
 
 ## 产品预览
 

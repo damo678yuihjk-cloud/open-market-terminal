@@ -24,8 +24,6 @@ const translations = {
     releaseTagLeverage: "合约杠杆",
     releaseTagOptions: "期权秒合约",
     releaseViewSource: "查看 Telegram 原帖",
-    contactAuthorShort: "联系作者",
-    contactAuthor: "联系作者 Telegram · @damo886688",
     demoEyebrow: "功能演示",
     demoTitle: "查看完整交易流程",
     demoCopy: "PC 与 H5 两段录屏，展示 999 黑色版本的主要交易入口和功能流程。",
@@ -147,8 +145,6 @@ const translations = {
     releaseTagLeverage: "Leveraged contracts",
     releaseTagOptions: "Options & quick contracts",
     releaseViewSource: "View Telegram post",
-    contactAuthorShort: "Contact author",
-    contactAuthor: "Contact author on Telegram · @damo886688",
     demoEyebrow: "Product demos",
     demoTitle: "See the complete trading flow",
     demoCopy:
