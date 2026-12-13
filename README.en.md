@@ -1,8 +1,12 @@
+Complete PC and H5 walkthroughs: [Telegram demo video](https://t.me/opencss/13)
+
 # Coin UniApp Multi-Market Trading Platform
 
 **Crypto · Stocks · Forex · Metals**
 
 [简体中文](README.md) | **English**
+
+**GitHub search keywords:** multi-asset trading terminal · crypto · stocks · forex · precious metals · spot trading · leveraged contracts · options trading · H5 · PC · UniApp · Vue 2 · 多资产交易终端 · 加密货币 · 股票 · 外汇 · 贵金属
 
 A multi-market trading front end built with UniApp and Vue 2, covering desktop H5, mobile H5, App and mini program builds. It includes market lists, candlestick charts, contract and options entry points, wallets, internationalization, multiple themes and responsive layouts.
 
@@ -20,8 +24,6 @@ A multi-market trading front end built with UniApp and Vue 2, covering desktop H
 | --- | --- |
 | [![PC feature demo](./assets/hero.png)](https://t.me/opencss/13) | [![H5 mobile feature demo](./assets/markets-list.png)](https://t.me/opencss/13) |
 | [Watch the PC demo on Telegram (1:11)](https://t.me/opencss/13) | [Watch the H5 demo on Telegram (0:54)](https://t.me/opencss/13) |
-
-Complete PC and H5 walkthroughs: [Telegram demo video](https://t.me/opencss/13)
 
 ## Product Positioning
 

@@ -1,6 +1,10 @@
+完整 PC 与 H5 功能演示：[Telegram 演示视频](https://t.me/opencss/13)
+
 # Coin UniApp 多市场交易平台
 
 **简体中文** | [English](README.en.md)
+
+**GitHub 搜索关键词：** 多资产交易终端 · 加密货币 · 股票 · 外汇 · 贵金属 · 现货交易 · 合约杠杆 · 期权交易 · H5 · PC · UniApp · Vue 2 · crypto trading · multi-asset terminal · forex · stocks · metals
 
 **加密货币 · 股票 · 外汇 · 贵金属**
 
@@ -20,8 +24,6 @@
 | --- | --- |
 | [![PC 端功能演示](./assets/hero.png)](https://t.me/opencss/13) | [![H5 移动端功能演示](./assets/markets-list.png)](https://t.me/opencss/13) |
 | [在 Telegram 查看 PC 端视频（1 分 11 秒）](https://t.me/opencss/13) | [在 Telegram 查看 H5 端视频（54 秒）](https://t.me/opencss/13) |
-
-完整 PC 与 H5 功能演示：[Telegram 演示视频](https://t.me/opencss/13)
 
 ## 项目定位
 
