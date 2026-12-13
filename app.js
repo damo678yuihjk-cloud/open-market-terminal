@@ -4,6 +4,7 @@ const translations = {
     navOverview: "总览",
     navMarkets: "市场",
     navTrade: "交易",
+    navDemos: "演示",
     navPortfolio: "资产",
     systemOperational: "系统运行正常",
     accountLabel: "主账户",
@@ -23,6 +24,21 @@ const translations = {
     releaseTagLeverage: "合约杠杆",
     releaseTagOptions: "期权秒合约",
     releaseViewSource: "查看 Telegram 原帖",
+    contactAuthorShort: "联系作者",
+    contactAuthor: "联系作者 Telegram · @damo886688",
+    demoEyebrow: "功能演示",
+    demoTitle: "查看完整交易流程",
+    demoCopy: "PC 与 H5 两段录屏，展示 999 黑色版本的主要交易入口和功能流程。",
+    demoPcTitle: "PC 专业交易端",
+    demoPcMeta: "完整桌面工作区 · 1 分 11 秒",
+    demoPcTagTrading: "现货与合约杠杆",
+    demoPcTagOptions: "期权 / 秒合约",
+    demoPcTagAssets: "多资产行情与资产",
+    demoH5Title: "H5 移动交易端",
+    demoH5Meta: "移动端完整流程 · 54 秒",
+    demoH5TagMarkets: "移动行情",
+    demoH5TagTrade: "快速交易",
+    demoH5TagSwitch: "多市场切换",
     metricMarkets: "交易市场",
     metricCoverage: "行情覆盖",
     metricLatency: "平均延迟",
@@ -111,6 +127,7 @@ const translations = {
     navOverview: "Overview",
     navMarkets: "Markets",
     navTrade: "Trade",
+    navDemos: "Demos",
     navPortfolio: "Portfolio",
     systemOperational: "All systems operational",
     accountLabel: "Primary account",
@@ -130,6 +147,22 @@ const translations = {
     releaseTagLeverage: "Leveraged contracts",
     releaseTagOptions: "Options & quick contracts",
     releaseViewSource: "View Telegram post",
+    contactAuthorShort: "Contact author",
+    contactAuthor: "Contact author on Telegram · @damo886688",
+    demoEyebrow: "Product demos",
+    demoTitle: "See the complete trading flow",
+    demoCopy:
+      "Two walkthroughs cover the PC and H5 interfaces, showing the main trading entry points and feature flows in the 999 Dark edition.",
+    demoPcTitle: "PC trading workspace",
+    demoPcMeta: "Complete desktop workspace · 1:11",
+    demoPcTagTrading: "Spot & leveraged contracts",
+    demoPcTagOptions: "Options & quick contracts",
+    demoPcTagAssets: "Multi-market quotes & assets",
+    demoH5Title: "H5 mobile trading",
+    demoH5Meta: "Complete mobile flow · 0:54",
+    demoH5TagMarkets: "Mobile markets",
+    demoH5TagTrade: "Fast order entry",
+    demoH5TagSwitch: "Market switching",
     metricMarkets: "Markets",
     metricCoverage: "Coverage",
     metricLatency: "Avg. latency",
@@ -808,6 +841,15 @@ document.querySelectorAll("[data-lang]").forEach((button) => {
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", () => syncNavState(link.getAttribute("href")));
+});
+
+const demoVideos = [...document.querySelectorAll(".demo-video")];
+demoVideos.forEach((video) => {
+  video.addEventListener("play", () => {
+    demoVideos.forEach((otherVideo) => {
+      if (otherVideo !== video) otherVideo.pause();
+    });
+  });
 });
 
 window.addEventListener("resize", renderChart);

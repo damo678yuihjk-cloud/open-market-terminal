@@ -14,8 +14,6 @@
 
 ![Coin UniApp 多市场交易平台](./assets/hero.png)
 
-> 仓库还包含可直接打开的[中英文市场终端演示页](./index.html)，可在页面顶部切换 `中文 / EN`。
-
 ## 项目定位
 
 Coin UniApp 面向需要同时承载加密资产与股票类市场展示的交易产品，强调统一行情入口、低门槛多端交付和一致性的交易界面体验。
@@ -61,29 +59,3 @@ Coin UniApp 面向需要同时承载加密资产与股票类市场展示的交�
 | `white` 白色 | `#F5F7FA` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | `#E5E7EB` |
 
 新增主题时，优先在注册表补充完整字段，由 `vue.config.js` 统一生成 CSS 变量，不在业务页面复制主题分支。
-
-## 项目结构
-
-```text
-src/
-├─ pages/
-│  ├─ index/                 首页、市场资讯与快捷入口
-│  ├─ optional/              市场、合约、期权、现货与交易详情
-│  ├─ wallets/               钱包、充值、提现和资产记录
-│  ├─ loan/                  理财产品与订单
-│  ├─ login/                 登录、注册和密码流程
-│  └─ my/                    个人中心、设置、实名与消息
-├─ components/
-│  ├─ kline/                 K 线图表组件
-│  ├─ uview-ui/              uView 组件库
-│  ├─ F-Header.vue           PC 顶部导航
-│  ├─ F-Footer.vue           H5 底部导航
-│  └─ F-Service.vue          H5 客服入口
-├─ static/
-│  ├─ config/                主题、接口与环境配置
-│  ├─ image/                 页面与产品资源
-│  └─ lang/                  多语言资源
-├─ store/                    Vuex 状态模块
-├─ styles/                   全局主题和基础样式
-└─ App.vue                   全局主题、导航与系统弹窗样式
-```
